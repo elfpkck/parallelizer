@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.9"
 resolution-markers = [
     "python_full_version >= '3.12'",
@@ -274,9 +274,9 @@ wheels = [
 
 [[package]]
 name = "pydevd-pycharm"
-version = "263.5701.41"
+version = "263.8311.32"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/ab/11/9b3393cb93ecf529a386709e5cfafc9243b061128fce2a39d9ca341cecc5/pydevd_pycharm-263.5701.41.tar.gz", hash = "sha256:58c1f2cc09f92c3fecf08e0c42aa78759715674c2f0d2b345eabfec1a448d822", size = 7636669, upload-time = "2026-09-25T12:08:13.087Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a5/69/ee16771dd800a91fae70b604057f364c47dd589dceae09cc68fa4d3ffbbb/pydevd_pycharm-263.8311.32.tar.gz", hash = "sha256:5d03bd6b24ca1f9b21a6f0f7d42f3b00e2e6952ab2397a015af5281c250e23d4", size = 7637153, upload-time = "2026-11-20T12:41:51.813Z" }
 
 [[package]]
 name = "pygments"
